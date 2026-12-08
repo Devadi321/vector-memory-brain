@@ -1,0 +1,10 @@
+[package]
+name = "vector-memory-brain"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# std-only on purpose, like the other Rust projects.
+# No embedding API, no crates: embeddings are hashed TF-IDF vectors
+# (the "hashing trick"), the index is a real HNSW graph, and the
+# database is a plain text file. Nothing to download.

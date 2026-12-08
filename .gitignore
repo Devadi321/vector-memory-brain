@@ -1,0 +1,4 @@
+/target
+memories.db
+seed-memories.txt
+*.log
